@@ -8,8 +8,8 @@ Right now `SQLiteORM` has alpha state. It means that you can use it but API may 
 * aggregate functions ✅
 * getAll ✅
 * where ✅
-* updateAll ⛔️
 * deleteAll ⛔️
+* updateAll ⛔️
 * iteration ⛔️
 * pragma ⛔️
 * orderBy ⛔️
