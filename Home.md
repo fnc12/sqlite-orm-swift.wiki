@@ -14,6 +14,7 @@ Right now `SQLiteORM` has alpha state. It means that you can use it but API may 
 * pragma ⛔️
 * orderBy ⛔️
 * join ⛔️
+* select ⛔️
 * core/time/math functions ⛔️
 * application defined functions ⛔️
 * compound operators ⛔️
