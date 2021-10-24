@@ -4,6 +4,7 @@ Welcome to the `SQLiteORM` wiki!
 
 Right now `SQLiteORM` has alpha state. It means that you can use it but API may change before release. There are a lot of features to be done. You'll find a roadmap of features to be done below:
 
+* CRUD ✅
 * transactions ✅
 * aggregate functions ✅
 * getAll ✅
