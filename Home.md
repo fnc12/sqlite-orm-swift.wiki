@@ -13,7 +13,7 @@ Right now `SQLiteORM` has alpha state. It means that you can use it but API may 
 * updateAll ✅
 * iteration ⛔️
 * pragma ⛔️
-* orderBy ⛔️
+* orderBy ✅
 * join ⛔️
 * select ✅
 * core/time/math functions ⛔️
